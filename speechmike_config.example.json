@@ -1,0 +1,15 @@
+{
+  "trigger_keycode": -1,
+  "play_keycode": -1,
+  "trigger_label": "",
+  "play_label": "",
+  "pass_through_apps": ["Claude"],
+  "mic_device_index": null,
+  "whisper_model": "small",
+  "whisper_device": "cpu",
+  "whisper_compute": "int8",
+  "max_record_secs": 60,
+  "play_hid_signature": null,
+  "play_hid_vid": null,
+  "play_hid_pid": null
+}

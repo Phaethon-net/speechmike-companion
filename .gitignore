@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Live config — contains learned keycodes and device IDs specific to your setup
+# speechmike_config.example.json is the shareable template
+speechmike_config.json
+
+# Python
+__pycache__/
+*.pyc
+
+# Claude Code
+.claude/
